@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html >
+<head>
+   <title>Document</title>
+</head>
+<body>
+
+</body>
+    <script>
+/*         function showthis(){
+            console.log(this);
+        }
+        showthis(); */
+/*         const name="ahmed";
+        function sayname(){
+            console.log(this.name);
+        }
+        sayname(name); */
+/*         const user=()=>{
+            name="takwa";
+            console.log(this.name);
+
+        }
+        user();
+        const color={
+            name:"red",
+                type:"light",
+
+            good:function(){
+                console.log(this.name);
+                console.log(this.type);
+            }
+        }
+        color.good();
+        console.log(color.name);
+function car(){
+    console.log(this.marke);
+}
+car();
+ */
+const user={
+    name:"ahmed",
+    age:26,
+    city:"tunis",
+    id:"14789123"
+}
+const {contry="tunisia"}=user;
+const {contry: pays="egypt"}=user;
+console.log("pays",pays);
+console.log(contry);
+ const {city:ville ,id}=user;
+console.log("ville",ville);
+
+console.log(user.id); 
+const colors=["red","green","blue","yellow"];
+const [,,y]=colors;
+const [e,r,t,u]=colors;
+/* console.log(x);*/
+console.log(y);
+console.log(e);
+console.log(r);
+console.log(t);
+console.log(u);
+
+  
+
+        </script>
+</html>
